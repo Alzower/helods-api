@@ -1,0 +1,13 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Espace {
+  id     String   @id @default(uuid())
+  nom    String
+  creeLe DateTime @default(now())
+}
